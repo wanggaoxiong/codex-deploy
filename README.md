@@ -298,12 +298,23 @@ echo $env:AZURE_API_KEY
 
 ### Windows Online
 
+- If running the `.ps1` script is blocked by execution policy:
+  - run the following command first, then retry:
+  ```powershell
+  Set-ExecutionPolicy RemoteSigned -Scope CurrentUser
+  ```
 - If `winget` is unavailable:
   - switch to `install-codex-windows-offline.ps1`
 - If Microsoft Store installation fails:
   - continue using Codex CLI only, or ask IT to distribute the app through the approved enterprise software channel
 
 ### Windows Offline
+
+- If running the `.ps1` script is blocked by execution policy:
+  - run the following command first, then retry:
+  ```powershell
+  Set-ExecutionPolicy RemoteSigned -Scope CurrentUser
+  ```
 
 - If download is blocked:
   - manually download the standalone executable on an allowed machine
